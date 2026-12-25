@@ -28,8 +28,9 @@ npm test         # types, build, and what the built page must have
 | File | What it is |
 |--|--|
 | `src/App.tsx` | The page |
-| `src/style.css` | Colours and sizes, on the first lines |
-| `project.json` | Name, sentence and hue. The title, the description and the icon come from here |
+| `src/brand.css` | The colours and the letters, on top of Halora |
+| `src/style.css` | What Halora does not have |
+| `project.json` | Name, sentence and hue. The title, the description, the icon and every colour come from here |
 | `docker/nginx.conf` | Cache and addresses |
 | `docker/headers.conf` | What the browser may load |
 
@@ -60,7 +61,7 @@ To go back, revert the commit and push.
 
 |  |  |
 |--|--|
-| **Page** | React 19, TypeScript 7, plain CSS with `light-dark()` |
+| **Page** | React 19, TypeScript 7, [Halora](https://designsystem.lab.mateuseap.com) 0.4 |
 | **Build** | Vite 8, Node 26 |
 | **Server** | nginx without root, on port 8080, with a strict content policy |
 | **Tests** | Node's own runner, over the built page |
